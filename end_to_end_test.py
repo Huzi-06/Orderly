@@ -101,7 +101,7 @@ def test_order(order_number):
 
 print()
 print("========================================")
-print("     CLOUDCART END-TO-END TEST")
+print("     ORDERLY END-TO-END TEST")
 print("========================================")
 print(f"Orders:       {NUM_ORDERS}")
 print(f"Concurrency:  {CONCURRENCY}")

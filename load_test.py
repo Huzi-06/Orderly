@@ -106,7 +106,7 @@ def create_order():
 
 print()
 print("========================================")
-print("       CLOUDCART LOAD TEST")
+print("       ORDERLY LOAD TEST")
 print("========================================")
 print(f"Orders:       {NUM_ORDERS}")
 print(f"Concurrency:  {CONCURRENCY}")
